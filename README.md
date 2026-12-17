@@ -89,3 +89,9 @@ python scripts/render_evidence_page.py
 python scripts/profile_evidence_tables.py
 python scripts/render_table_profiles.py
 ```
+
+## Published benchmark comparators — 2026-12-17
+
+P. G. van Dokkum (2001), *Cosmic-Ray Rejection by Laplacian Edge Detection*, PASP 113, 1420–1427, [arXiv:astro-ph/0108003](https://arxiv.org/abs/astro-ph/0108003), motivates spatial-sharpness discrimination. K. Zhang & J. S. Bloom, *deepCR: Cosmic Ray Rejection with Deep Learning* (2020), [arXiv:1907.09500](https://arxiv.org/abs/1907.09500), compares recovery on ACS/WFC fields of different morphology. Their results are not directly comparable to the injected-pixel precision here: pre-existing events may be legitimate detections but absent from injection truth. Future comparisons should use paired original/injected masks, independently validated native cosmic-ray labels where available, matched false-positive budgets, and flux errors on untouched stars. Hold out complete exposures, not neighboring pixels.
+
+Source records screened 2026-12-17; AI-assisted annotation; no new numerical result.
